@@ -1,0 +1,35 @@
+body {
+background-color: yellow;
+color: white;
+}
+
+header {
+    background-color: green;
+    color: black;
+    text-align: center;
+    border-radius: 30px;
+}
+
+main {
+    background-color: blue;
+    border-radius: 10px;
+    padding: 20px;
+   
+}
+section {
+    background-color: red;
+}
+
+footer {
+    background-color: purple;
+}
+a{
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+
+    a:hover{
+        background-color: gray;
+    }
+}
